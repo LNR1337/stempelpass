@@ -1,6 +1,6 @@
 {
- "code": 189,
- "version": "1.46",
- "notes": "Neuer Kopf: Stufen-Balken + Sonderhefte als Kreise. Nadeln & 46 Abzeichen als Stempelabdruck, Icons überall gezeichnet. Weihnachtsstempel 2026 (Touringen). Karte gruppiert auch Zusatz-Hefte.",
+ "code": 190,
+ "version": "1.47",
+ "notes": "Hefte in einem: ein Hefte-Knopf, ein Fenster für Haupt- und Sonderhefte (antippen = öffnen, Schalter = an/aus) und Zusatzhefte auf der Karte. Weihnachtsstempel 2026 als rote Bonus-Stempel auf der Touringen-Karte. Heft-Icons gezeichnet.",
  "apk": "Stempelpass-test.apk"
 }
