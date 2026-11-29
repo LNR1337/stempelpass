@@ -1,6 +1,6 @@
 {
- "code": 188,
- "version": "1.45",
- "notes": "Eigene Aussicht-Fotos landen jetzt auch im Fotoalbum und im Tagesüberblick (frühere werden beim Öffnen des Stempels nachgeholt).",
+ "code": 189,
+ "version": "1.46",
+ "notes": "Neuer Kopf: Stufen-Balken + Sonderhefte als Kreise. Nadeln & 46 Abzeichen als Stempelabdruck, Icons überall gezeichnet. Weihnachtsstempel 2026 (Touringen). Karte gruppiert auch Zusatz-Hefte.",
  "apk": "Stempelpass-test.apk"
 }
