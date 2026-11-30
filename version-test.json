@@ -1,6 +1,6 @@
 {
- "code": 190,
- "version": "1.47",
- "notes": "Hefte in einem: ein Hefte-Knopf, ein Fenster für Haupt- und Sonderhefte (antippen = öffnen, Schalter = an/aus) und Zusatzhefte auf der Karte. Weihnachtsstempel 2026 als rote Bonus-Stempel auf der Touringen-Karte. Heft-Icons gezeichnet.",
+ "code": 191,
+ "version": "1.48",
+ "notes": "Stempel-Effekt „+1 in den Ring“. Stempel in mehreren Heften: Abfrage, in welche Hefte er auch kommt (merkbar). Hefte im Kopf: Stil wählbar (Stempel, Reiter, Kreise). „Fast geschafft“ mit Sonderheften und Tour zu den fehlenden Stempeln. Neues Widget „Heute“ mit Wetter, Tagesziel und nächstem Stempel. Deister, Zittau und Rattenfänger für alle. Freunde-Seitenleiste für alle. Neue Icons.",
  "apk": "Stempelpass-test.apk"
 }
