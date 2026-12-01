@@ -1,6 +1,6 @@
 {
- "code": 192,
- "version": "1.49",
- "notes": "Für alle: Foto-Pins, Wanderungen mit Mini-Karte, Gebiet wischen, Wischen zum Stempeln, Name aufs Foto, Kopf klappt beim Bewegen ein, neue kompakte Navi. Neue Menüs und untere Leisten (vom Gründer umschaltbar). Offline-Vorabladen und Stein-Börse entfernt.",
+ "code": 193,
+ "version": "1.50",
+ "notes": "Nadel-Fotos: nach Neuinstallation kommen jetzt alle aus der Cloud zurück. Abgleich schon beim Start.",
  "apk": "Stempelpass-test.apk"
 }
