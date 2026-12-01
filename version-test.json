@@ -1,6 +1,6 @@
 {
- "code": 191,
- "version": "1.48",
- "notes": "Stempel-Effekt „+1 in den Ring“. Stempel in mehreren Heften: Abfrage, in welche Hefte er auch kommt (merkbar). Hefte im Kopf: Stil wählbar (Stempel, Reiter, Kreise). „Fast geschafft“ mit Sonderheften und Tour zu den fehlenden Stempeln. Neues Widget „Heute“ mit Wetter, Tagesziel und nächstem Stempel. Deister, Zittau und Rattenfänger für alle. Freunde-Seitenleiste für alle. Neue Icons.",
+ "code": 192,
+ "version": "1.49",
+ "notes": "Für alle: Foto-Pins, Wanderungen mit Mini-Karte, Gebiet wischen, Wischen zum Stempeln, Name aufs Foto, Kopf klappt beim Bewegen ein, neue kompakte Navi. Neue Menüs und untere Leisten (vom Gründer umschaltbar). Offline-Vorabladen und Stein-Börse entfernt.",
  "apk": "Stempelpass-test.apk"
 }
