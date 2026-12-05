@@ -1,6 +1,6 @@
 {
- "code": 193,
- "version": "1.50",
- "notes": "Nadel-Fotos: nach Neuinstallation kommen jetzt alle aus der Cloud zurück. Abgleich schon beim Start.",
+ "code": 194,
+ "version": "1.51",
+ "notes": "Alle eigenen Daten + Fotos in der Cloud. Stempel-Fotos: 1 Ausblick + 1 Kasten. Kopfbild: Lieblingsfoto oder schlichtes Brocken-Bild. Freunde: Tag zusammengefasst, Uhrzeit, Avatar + Datum. Bento-Menü & flache Leiste aufgehübscht, Admin-Knopf oben. Gezeichnete Medaillen.",
  "apk": "Stempelpass-test.apk"
 }
