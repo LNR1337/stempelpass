@@ -1,6 +1,6 @@
 {
- "code": 195,
- "version": "1.52",
- "notes": "Fix: App hing beim Start im Ladebildschirm (flache Leiste). Dazu alles aus 1.51.",
+ "code": 196,
+ "version": "1.53",
+ "notes": "Wartburg-Bild im Kopf für Touringen, Brocken nur im Harz, Navi-Leiste eckig mit Blase über Symbol und Text, Wischen am Heft-Rand wechselt die Gegend.",
  "apk": "Stempelpass-test.apk"
 }
