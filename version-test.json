@@ -1,6 +1,6 @@
 {
- "code": 197,
- "version": "1.54",
- "notes": "Bento-Menü und flache Navi-Leiste für alle, Rückgängig statt Nachfragen beim Löschen und Stempel entfernen, Heft-Leiste klappt bei offener Zeitachse ein.",
+ "code": 198,
+ "version": "1.55",
+ "notes": "Sonderstempel mit eigener Farbe und ⓘ-Infos (Admins können jeden Stempel umstellen), Wippertal-Hinweise nach dem Heft.",
  "apk": "Stempelpass-test.apk"
 }
