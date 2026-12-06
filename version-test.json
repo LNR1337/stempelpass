@@ -1,6 +1,6 @@
 {
- "code": 199,
- "version": "1.56",
- "notes": "Zeitachse mit Filtern, kleinem Kopf und Meilenstein-Karten, Story-Leiste: online glüht grün, gemalte Status- und Lieblingsstempel-Icons.",
+ "code": 200,
+ "version": "1.57",
+ "notes": "Zeitachse: echte Karte mit Nummern, keine doppelten Stempel, 'Stempel ansehen' springt zum Stempel. Neue Ideen zum Testen (Navi lange drücken, Kartenknöpfe unten, Stempeln-Knopf).",
  "apk": "Stempelpass-test.apk"
 }
