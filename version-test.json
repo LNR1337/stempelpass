@@ -1,6 +1,6 @@
 {
- "code": 198,
- "version": "1.55",
- "notes": "Sonderstempel mit eigener Farbe und ⓘ-Infos (Admins können jeden Stempel umstellen), Wippertal-Hinweise nach dem Heft.",
+ "code": 199,
+ "version": "1.56",
+ "notes": "Zeitachse mit Filtern, kleinem Kopf und Meilenstein-Karten, Story-Leiste: online glüht grün, gemalte Status- und Lieblingsstempel-Icons.",
  "apk": "Stempelpass-test.apk"
 }
