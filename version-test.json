@@ -1,6 +1,6 @@
 {
- "code": 200,
- "version": "1.57",
- "notes": "Zeitachse: echte Karte mit Nummern, keine doppelten Stempel, 'Stempel ansehen' springt zum Stempel. Neue Ideen zum Testen (Navi lange drücken, Kartenknöpfe unten, Stempeln-Knopf).",
+ "code": 201,
+ "version": "1.58",
+ "notes": "Neuigkeiten als kompakte Liste, Stempel an einer Stelle (50 m) zusammengeführt, Zeitachse bleibt beim Filtern offen, Bento-Menü aufgeräumt, Kopfbild 'Mein Foto' repariert. Neue Ideen zum Testen: S1–S4, P2, P4.",
  "apk": "Stempelpass-test.apk"
 }
