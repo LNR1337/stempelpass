@@ -1,6 +1,6 @@
 {
- "code": 163,
- "version": "1.20 Store-Vorschau",
- "notes": "Store-Vorschau: so könnte die öffentliche Version aussehen – ohne Testkanal, mit Rechtliches & Konto, Gebiete-offline aus, OSM-Hinweis",
+ "code": 202,
+ "version": "1.59",
+ "notes": "Navi mit 4 Knöpfen (Karte|Liste-Umschalter), neuer Tipp, P2/P4, S1–S4 – zum Ausprobieren",
  "apk": "Stempelpass-owner.apk"
 }
