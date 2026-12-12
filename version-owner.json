@@ -1,6 +1,6 @@
 {
- "code": 202,
- "version": "1.59",
- "notes": "Navi mit 4 Knöpfen (Karte|Liste-Umschalter), neuer Tipp, P2/P4, S1–S4 – zum Ausprobieren",
+ "code": 203,
+ "version": "1.60",
+ "notes": "Navi mit 4 Knöpfen ohne Punkte, dunkler Tipp, 'in N Heften' nur für deine Hefte",
  "apk": "Stempelpass-owner.apk"
 }
