@@ -1,6 +1,6 @@
 {
- "code": 211,
- "version": "1.68",
- "notes": "Bento auf fast allen Seiten (Tagebuch, Herausforderungen, Übersicht, Nadel-Antrag, Runde, Fotoalbum, Über, Fast geschafft, Postfach, Backup, Level, Was mach ich heute, Nadel, Tour planen, dunkle Karte, Punkt auf der Karte, alle Auswahl-Listen), neues Sonderheft „Sagen Eichsfeld“ (Platzhalter)",
+ "code": 212,
+ "version": "1.69",
+ "notes": "Navi kompakter, Knöpfe neu, nichts mehr doppelt · Stempelname mittig unter Foto-Pins · Mini-Pins für mehrere Hefte sichtbar · Verwaltung und Nutzerliste als Bento mit mehr Details · alle Auswahl-Listen als Kacheln",
  "apk": "Stempelpass-owner.apk"
 }
