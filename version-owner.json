@@ -1,6 +1,6 @@
 {
- "code": 207,
- "version": "1.64",
- "notes": "Kopf luftiger, Haken im Kreis, Heft-Leiste nur waagrecht, Nutzungs-Statistik (nur Gründer), Bento-Vorschau für Statistik/Wanderungen/Freund-Profil/Admin",
+ "code": 208,
+ "version": "1.65",
+ "notes": "Statistik, Admin-Statistik und Wanderungen fest im Bento-Stil (auch Wandern → Gelaufen), Profil-Designs P1/P2/P3 zum Durchschalten (nur Gründer)",
  "apk": "Stempelpass-owner.apk"
 }
