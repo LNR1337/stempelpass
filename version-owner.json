@@ -1,6 +1,6 @@
 {
- "code": 210,
- "version": "1.67",
- "notes": "W1, F2 (ausgebaut) und P1 (verbessert) für alle, Mini-Pins für Stempel in mehreren Heften (im Kartenmenü umstellbar), Navi N1/N2/N3 zum Durchschalten (nur Gründer)",
+ "code": 211,
+ "version": "1.68",
+ "notes": "Bento auf fast allen Seiten (Tagebuch, Herausforderungen, Übersicht, Nadel-Antrag, Runde, Fotoalbum, Über, Fast geschafft, Postfach, Backup, Level, Was mach ich heute, Nadel, Tour planen, dunkle Karte, Punkt auf der Karte, alle Auswahl-Listen), neues Sonderheft „Sagen Eichsfeld“ (Platzhalter)",
  "apk": "Stempelpass-owner.apk"
 }
