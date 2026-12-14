@@ -1,6 +1,6 @@
 {
- "code": 206,
- "version": "1.63",
- "notes": "Gegend-Anzeige neben dem Namen (1/4, Pfeile oder Punkte), Alle-Hefte-Knopf rechts in der Kartenleiste, Kopf-Bilder dunkler",
+ "code": 207,
+ "version": "1.64",
+ "notes": "Kopf luftiger, Haken im Kreis, Heft-Leiste nur waagrecht, Nutzungs-Statistik (nur Gründer), Bento-Vorschau für Statistik/Wanderungen/Freund-Profil/Admin",
  "apk": "Stempelpass-owner.apk"
 }
