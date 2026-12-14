@@ -1,6 +1,6 @@
 {
- "code": 208,
- "version": "1.65",
- "notes": "Statistik, Admin-Statistik und Wanderungen fest im Bento-Stil (auch Wandern → Gelaufen), Profil-Designs P1/P2/P3 zum Durchschalten (nur Gründer)",
+ "code": 209,
+ "version": "1.66",
+ "notes": "P1 Standard-Profil mit Zeitstreifen & Nadel-Fotos, Neue Ideen fest eingestellt, Freunde F1/F2/F3 und Wandern W1/W2/W3 zum Durchschalten (nur Gründer)",
  "apk": "Stempelpass-owner.apk"
 }
