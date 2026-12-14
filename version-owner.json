@@ -1,6 +1,6 @@
 {
- "code": 212,
- "version": "1.69",
- "notes": "Navi kompakter, Knöpfe neu, nichts mehr doppelt · Stempelname mittig unter Foto-Pins · Mini-Pins für mehrere Hefte sichtbar · Verwaltung und Nutzerliste als Bento mit mehr Details · alle Auswahl-Listen als Kacheln",
+ "code": 213,
+ "version": "1.70",
+ "notes": "„In der Nähe“-Karten unten auf der Karte · Stempel-Fenster als Bento (Info-Kacheln, Heft-Kachel, kleiner Foto-Aufruf, nichts doppelt) · Nutzer-Knöpfe als Kacheln",
  "apk": "Stempelpass-owner.apk"
 }
