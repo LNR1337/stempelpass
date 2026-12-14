@@ -1,6 +1,6 @@
 {
- "code": 205,
- "version": "1.62",
- "notes": "Heft-Leiste schöner (feste Größe, Verlauf rechts, dunkler Hintergrund), Kopf ohne Doppelung, Heute-Karte repariert, kleinere Punkte beim Rauszoomen",
+ "code": 206,
+ "version": "1.63",
+ "notes": "Gegend-Anzeige neben dem Namen (1/4, Pfeile oder Punkte), Alle-Hefte-Knopf rechts in der Kartenleiste, Kopf-Bilder dunkler",
  "apk": "Stempelpass-owner.apk"
 }
