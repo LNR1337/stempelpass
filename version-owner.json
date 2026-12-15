@@ -1,6 +1,6 @@
 {
- "code": 213,
- "version": "1.70",
- "notes": "„In der Nähe“-Karten unten auf der Karte · Stempel-Fenster als Bento (Info-Kacheln, Heft-Kachel, kleiner Foto-Aufruf, nichts doppelt) · Nutzer-Knöpfe als Kacheln",
+ "code": 214,
+ "version": "1.71",
+ "notes": "Neu seit 1.58: Bento-Design fast überall (Liste mit Foto-Umschalter, Stempel-Fenster, Routen, Freunde, Profil, Statistik, Navi kompakt), „In der Nähe“-Karten auf der Karte, Mini-Pins für Stempel in mehreren Heften, Heft-Kachel im Stempel mit ＋ zum Nachtragen, Duell verständlicher, Vergleich mit Freunden, neues Sonderheft Sagen Eichsfeld (noch Platzhalter), viele kleine Fixes.",
  "apk": "Stempelpass-owner.apk"
 }
