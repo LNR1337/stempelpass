@@ -1,6 +1,6 @@
 {
- "code": 218,
- "version": "1.75",
- "notes": "Eichsfeld: alle 16 Stempelstellen jetzt auf den offiziellen Touringen-Koordinaten · 10 Pilgerstempel mit Position · Im Sonderheft zeigen Karte und Wandern nur noch dessen Touren",
+ "code": 219,
+ "version": "1.76",
+ "notes": "Navi für alle im kompakten N1-Stil, untere Leiste kleiner · Aufnahme-Panel als kompaktes Bento mit mehr Infos · Foto-Pin ersetzt den normalen Pin · Geöffneter Stempel rutscht über das Fenster · Pilger-Nummern wie P15 gut lesbar",
  "apk": "Stempelpass-test.apk"
 }
