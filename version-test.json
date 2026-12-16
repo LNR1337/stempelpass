@@ -1,6 +1,6 @@
 {
- "code": 214,
- "version": "1.71",
- "notes": "Neu seit 1.58: Bento-Design fast überall (Liste mit Foto-Umschalter, Stempel-Fenster, Routen, Freunde, Profil, Statistik, Navi kompakt), „In der Nähe“-Karten auf der Karte, Mini-Pins für Stempel in mehreren Heften, Heft-Kachel im Stempel mit ＋ zum Nachtragen, Duell verständlicher, Vergleich mit Freunden, neues Sonderheft Sagen Eichsfeld (noch Platzhalter), viele kleine Fixes.",
+ "code": 216,
+ "version": "1.73",
+ "notes": "Neu seit 1.71: Sonderheft Sagen Eichsfeld komplett (16 Routen mit Strecken und Stempelpunkten, 21 Pilgerstempel) · Kopfbild ohne Bäume, zeigt jetzt auch Aussicht-Fotos · Stempelkarte im Profil mit echter Karte · Info-Kacheln im Stempel als Wischleiste · Routen, Vergleich und mehr als Bento · Duell verständlicher · Standort-Teilen als goldenes 📍 am Freunde-Knopf",
  "apk": "Stempelpass-test.apk"
 }

@@ -1,6 +1,6 @@
 {
- "code": 215,
- "version": "1.72",
- "notes": "Kopfbild ohne Bäume, „Mein Foto“ findet jetzt auch Aussicht-Fotos · Stempelkarte im Profil mit echter Karte · Info-Kacheln im Stempel als Wischleiste · Route, Vergleich, Moderator-Bereich, Positionen und Stempel bearbeiten als Bento · Duell verständlicher",
+ "code": 216,
+ "version": "1.73",
+ "notes": "Sonderheft Sagen Eichsfeld komplett: 16 Routen mit Tourdaten, Stempelpunkten und Strecken auf der Karte + 21 Pilgerstempel · Standort-Teilen jetzt als goldenes 📍 am Freunde-Knopf",
  "apk": "Stempelpass-owner.apk"
 }
