@@ -1,6 +1,6 @@
 {
- "code": 216,
- "version": "1.73",
- "notes": "Sonderheft Sagen Eichsfeld komplett: 16 Routen mit Tourdaten, Stempelpunkten und Strecken auf der Karte + 21 Pilgerstempel · Standort-Teilen jetzt als goldenes 📍 am Freunde-Knopf",
+ "code": 217,
+ "version": "1.74",
+ "notes": "Eichsfeld: 21 Pilgerstempel jetzt Sonderstempel (Heft voll mit den 16 Routenstempeln) · Pilger-Gravelrunde als Route · Lutterblick-Pin korrigiert · Fix: Stempel-Fenster rutschte bei langem Heftnamen zur Seite",
  "apk": "Stempelpass-owner.apk"
 }
