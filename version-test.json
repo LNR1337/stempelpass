@@ -1,6 +1,6 @@
 {
- "code": 217,
- "version": "1.74",
- "notes": "Eichsfeld: 21 Pilgerstempel jetzt Sonderstempel (Heft voll mit den 16 Routenstempeln) · Pilger-Gravelrunde als Route · Lutterblick-Pin korrigiert · Fix: Stempel-Fenster rutschte bei langem Heftnamen zur Seite",
+ "code": 218,
+ "version": "1.75",
+ "notes": "Eichsfeld: alle 16 Stempelstellen jetzt auf den offiziellen Touringen-Koordinaten · 10 Pilgerstempel mit Position · Im Sonderheft zeigen Karte und Wandern nur noch dessen Touren",
  "apk": "Stempelpass-test.apk"
 }
