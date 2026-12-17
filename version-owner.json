@@ -1,6 +1,6 @@
 {
- "code": 223,
- "version": "1.80",
- "notes": "Startpunkt je Stempel: Admins legen fest, wo man parkt und losläuft – alle sehen ihn beim Stempel (Hinfahren, in eigene Startpunkte übernehmen) · Admin-Notiz je Stempel (nur Admins & Mods)",
+ "code": 224,
+ "version": "1.81",
+ "notes": "Geöffneter Stempel zeigt seinen Startpunkt auf der Karte · Aussicht-Fotos laden schneller, „Erstes Foto teilen“ erscheint sofort · Admin-Notiz auch auf Foto-Vorschau antippbar",
  "apk": "Stempelpass-owner.apk"
 }
