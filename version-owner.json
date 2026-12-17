@@ -1,6 +1,6 @@
 {
- "code": 222,
- "version": "1.79",
- "notes": "Pilger-Fortschritt als lila Chip im Kopf, Ring zählt nur Routenstempel · Navi fest kompakt · Navi, Aufnahme und Standort-Knopf überlappen nicht mehr · Wanderbericht ohne doppelte Zahlen",
+ "code": 223,
+ "version": "1.80",
+ "notes": "Admin-Notiz je Stempel (nur Admins & Mods sehen und schreiben sie)",
  "apk": "Stempelpass-owner.apk"
 }
