@@ -1,6 +1,6 @@
 {
- "code": 219,
- "version": "1.76",
- "notes": "Navi für alle im kompakten N1-Stil, untere Leiste kleiner · Aufnahme-Panel als kompaktes Bento mit mehr Infos · Foto-Pin ersetzt den normalen Pin · Geöffneter Stempel rutscht über das Fenster · Pilger-Nummern wie P15 gut lesbar",
+ "code": 220,
+ "version": "1.77",
+ "notes": "Pilgerstempel lila mit Kreuz · Persönlicher Startpunkt: lange auf die Karte drücken → „Hier starte ich“, Tourenplaner und Rundenvorschlag starten dort · Koordinaten aus Google Maps mit Komma einfügbar · Neuer türkiser Karten-Pin · Eichsfeld E11, E12, E14 nach offizieller Liste korrigiert",
  "apk": "Stempelpass-owner.apk"
 }
