@@ -1,6 +1,6 @@
 {
- "code": 220,
- "version": "1.77",
- "notes": "Pilgerstempel lila mit Kreuz · Persönlicher Startpunkt: lange auf die Karte drücken → „Hier starte ich“, Tourenplaner und Rundenvorschlag starten dort · Koordinaten aus Google Maps mit Komma einfügbar · Neuer türkiser Karten-Pin · Eichsfeld E11, E12, E14 nach offizieller Liste korrigiert",
+ "code": 221,
+ "version": "1.78",
+ "notes": "Mehrere Startpunkte mit Namen · „Meine Startpunkte“ im Menü · Pilgerstempel: Kirchen-Info mit „jetzt wahrscheinlich offen/geschlossen“ · Pilger-Kreuze auf der Karte besser erkennbar",
  "apk": "Stempelpass-test.apk"
 }
