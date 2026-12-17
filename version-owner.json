@@ -1,6 +1,6 @@
 {
- "code": 224,
- "version": "1.81",
- "notes": "Geöffneter Stempel zeigt seinen Startpunkt auf der Karte · Aussicht-Fotos laden schneller, „Erstes Foto teilen“ erscheint sofort · Admin-Notiz auch auf Foto-Vorschau antippbar",
+ "code": 225,
+ "version": "1.82",
+ "notes": "Startpunkt am Stempel: Admins können ihn direkt bearbeiten/löschen · Pilger-Chip ohne „undefined“ beim Start · Duell vorerst ausgeblendet",
  "apk": "Stempelpass-owner.apk"
 }
