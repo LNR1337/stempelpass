@@ -1,6 +1,6 @@
 {
  "code": 223,
  "version": "1.80",
- "notes": "Admin-Notiz je Stempel (nur Admins & Mods sehen und schreiben sie)",
+ "notes": "Startpunkt je Stempel: Admins legen fest, wo man parkt und losläuft – alle sehen ihn beim Stempel (Hinfahren, in eigene Startpunkte übernehmen) · Admin-Notiz je Stempel (nur Admins & Mods)",
  "apk": "Stempelpass-test.apk"
 }
