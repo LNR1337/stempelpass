@@ -1,6 +1,6 @@
 {
- "code": 226,
- "version": "1.83",
- "notes": "Admin: „Zuletzt gestempelt“ je Nutzer · Nadel-Foto je Heft (Admin lädt hoch, alle sehen es) · Eichsfeld-Nadel schon mit 16 Routenstempeln · Sitzungsdauer als „1 min 12 s“",
+ "code": 227,
+ "version": "1.84",
+ "notes": "Ring-Knopf „Alle Hefte“ jetzt im Ebenen-Menü · Update-Neuerungen und „Was ist neu“ nur noch für den Gründer",
  "apk": "Stempelpass-test.apk"
 }
