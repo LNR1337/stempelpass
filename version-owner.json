@@ -1,6 +1,6 @@
 {
- "code": 225,
- "version": "1.82",
- "notes": "Startpunkt am Stempel: Admins können ihn direkt bearbeiten/löschen · Pilger-Chip ohne „undefined“ beim Start · Duell vorerst ausgeblendet",
+ "code": 226,
+ "version": "1.83",
+ "notes": "Admin: „Zuletzt gestempelt“ je Nutzer · Nadel-Foto je Heft (Admin lädt hoch, alle sehen es) · Eichsfeld-Nadel schon mit 16 Routenstempeln · Sitzungsdauer als „1 min 12 s“",
  "apk": "Stempelpass-owner.apk"
 }
