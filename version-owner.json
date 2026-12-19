@@ -1,6 +1,6 @@
 {
- "code": 229,
- "version": "1.86",
- "notes": "Update nur noch als Leiste oben · Chronik: „HEUTE“ verdeckt nichts mehr, Karte auch bei E-/P-Stempeln",
+ "code": 230,
+ "version": "1.87",
+ "notes": "Neuigkeiten zeigen alle Stempel der letzten 7 Tage",
  "apk": "Stempelpass-owner.apk"
 }
