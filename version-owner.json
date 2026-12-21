@@ -1,6 +1,6 @@
 {
- "code": 231,
- "version": "1.88",
- "notes": "Gebiete-Menü neu (A Standard, B zum Ausprobieren) · Wanderung an Lücken aufteilen · Navi-Leiste verschwindet nach Ankunft · Nachfrage bei Aufnahme > 8 h · Im Heft: Routen- und Pilger-Balken · Pilger-Chip auf Texthöhe",
+ "code": 232,
+ "version": "1.89",
+ "notes": "Sage zum Stempel vorlesen (Sagen Eichsfeld, Admins können Texte eintragen) · Karte „Amtlich“ (TopPlusOpen) · Berge plastisch (Relief-Schatten)",
  "apk": "Stempelpass-owner.apk"
 }
