@@ -1,6 +1,6 @@
 {
- "code": 232,
- "version": "1.89",
- "notes": "Sage zum Stempel vorlesen (Sagen Eichsfeld, Admins können Texte eintragen) · Karte „Amtlich“ (TopPlusOpen) · Berge plastisch (Relief-Schatten)",
+ "code": 233,
+ "version": "1.90",
+ "notes": "Stempel zeigen (Link zur Karte) · Gebiete bearbeiten + Hauptheft-Chip · Pilger-Punkte normal groß · Zoom in halben Stufen · neue Nähe-Karten · Amtlich mit Relief · Begrüßung raus · Mehrere Hefte: Schild",
  "apk": "Stempelpass-owner.apk"
 }
