@@ -1,6 +1,6 @@
 {
- "code": 233,
- "version": "1.90",
- "notes": "Stempel zeigen (Link zur Karte) · Gebiete bearbeiten + Hauptheft-Chip · Pilger-Punkte normal groß · Zoom in halben Stufen · neue Nähe-Karten · Amtlich mit Relief · Begrüßung raus · Mehrere Hefte: Schild",
+ "code": 234,
+ "version": "1.91",
+ "notes": "Gebiet wechseln: Kacheln unter dem Namen (Einstellung Einfach/Ausführlich) · Gebiet nach Standort vorschlagen · eigene Wetter-Symbole · Relief immer an · Mini-Ringe fest, Einzelheft-Gebiete ohne Heft-Leiste",
  "apk": "Stempelpass-owner.apk"
 }
