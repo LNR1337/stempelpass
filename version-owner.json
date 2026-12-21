@@ -1,6 +1,6 @@
 {
- "code": 230,
- "version": "1.87",
- "notes": "Neuigkeiten zeigen alle Stempel der letzten 7 Tage",
+ "code": 231,
+ "version": "1.88",
+ "notes": "Gebiete-Menü neu (A Standard, B zum Ausprobieren) · Wanderung an Lücken aufteilen · Navi-Leiste verschwindet nach Ankunft · Nachfrage bei Aufnahme > 8 h · Im Heft: Routen- und Pilger-Balken · Pilger-Chip auf Texthöhe",
  "apk": "Stempelpass-owner.apk"
 }
