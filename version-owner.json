@@ -1,6 +1,6 @@
 {
- "code": 234,
- "version": "1.91",
- "notes": "Gebiet wechseln: Kacheln unter dem Namen (Einstellung Einfach/Ausführlich) · Gebiet nach Standort vorschlagen · eigene Wetter-Symbole · Relief immer an · Mini-Ringe fest, Einzelheft-Gebiete ohne Heft-Leiste",
+ "code": 235,
+ "version": "1.92",
+ "notes": "Karten-Suche (Gründer): Koordinaten, Stempel, Orte · Freunde: Story-Leiste wie auf der Karte, kompakte Woche/Online/Karte-Leiste, Code-Zeile",
  "apk": "Stempelpass-owner.apk"
 }
