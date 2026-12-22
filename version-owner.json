@@ -1,6 +1,6 @@
 {
- "code": 235,
- "version": "1.92",
- "notes": "Karten-Suche (Gründer): Koordinaten, Stempel, Orte · Freunde: Story-Leiste wie auf der Karte, kompakte Woche/Online/Karte-Leiste, Code-Zeile",
+ "code": 236,
+ "version": "1.93",
+ "notes": "Karten-Suche (Gründer) · Freunde: Story-Leiste, kompakte Leiste, Code-Zeile · Gebiet wechseln per Kacheln (Einstellung) · Gebiet nach Standort · Wetter-Symbole · Relief immer an · Stempel zeigen · Sagen vorlesen · Karte „Amtlich“ · Zoom in halben Stufen · u. v. m.",
  "apk": "Stempelpass-owner.apk"
 }
