@@ -1,6 +1,6 @@
 {
- "code": 238,
- "version": "1.95",
- "notes": "Freundes-Touren mit Mini-Karte · Stempelkarte von Freunden: Gebiete ein-/ausblenden · Aufnahme erkennt Autofahrten · Karte: nur Parkplätze · Sage „Die Ahnfrau“ bei E3",
+ "code": 239,
+ "version": "1.96",
+ "notes": "Navi: realistischere Gehzeit (eigenes Tempo + 10 min je 100 Höhenmeter), Ansage korrigiert sich mit Höhenmetern, Zeiten als „eine Stunde und 25 Minuten“ · Wanderbericht: „Zeit pro Kilometer“ ohne Uhrzeiten ausgeblendet",
  "apk": "Stempelpass-owner.apk"
 }
