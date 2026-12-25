@@ -1,6 +1,6 @@
 {
- "code": 239,
- "version": "1.96",
- "notes": "Navi: realistischere Gehzeit (eigenes Tempo + 10 min je 100 Höhenmeter), Ansage korrigiert sich mit Höhenmetern, Zeiten als „eine Stunde und 25 Minuten“ · Wanderbericht: „Zeit pro Kilometer“ ohne Uhrzeiten ausgeblendet",
+ "code": 240,
+ "version": "1.97",
+ "notes": "Navi: „Ende“ mit eigenem Fenster, beendet auch die Hintergrund-Navi · Knöpfe reagieren zuverlässig · eine Gehzeit-Rechnung überall · keine doppelten Ansagen im Sparmodus · unterwegs kein Wegwahl-Fenster mehr",
  "apk": "Stempelpass-owner.apk"
 }
