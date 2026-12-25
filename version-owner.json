@@ -1,6 +1,6 @@
 {
- "code": 240,
- "version": "1.97",
- "notes": "Navi: „Ende“ mit eigenem Fenster, beendet auch die Hintergrund-Navi · Knöpfe reagieren zuverlässig · eine Gehzeit-Rechnung überall · keine doppelten Ansagen im Sparmodus · unterwegs kein Wegwahl-Fenster mehr",
+ "code": 241,
+ "version": "1.98",
+ "notes": "Navi: eine Navi für alles – Stempel, Listen, Ausflug-Etappen, Abstecher; alte Navi wird immer sauber beendet · „Ende“ fragt bei laufender Aufnahme: Navi und Aufnahme beenden oder nur Navi",
  "apk": "Stempelpass-owner.apk"
 }
