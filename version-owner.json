@@ -1,6 +1,6 @@
 {
- "code": 241,
- "version": "1.98",
- "notes": "Navi: eine Navi für alles – Stempel, Listen, Ausflug-Etappen, Abstecher; alte Navi wird immer sauber beendet · „Ende“ fragt bei laufender Aufnahme: Navi und Aufnahme beenden oder nur Navi",
+ "code": 242,
+ "version": "1.99",
+ "notes": "Neue Region: Gipfel-Pass Bischofsheim i.d.Rhön (7 Stempel, erst Gründer/Tester) · Navi: eine Navi für alles · „Ende“ fragt bei laufender Aufnahme",
  "apk": "Stempelpass-owner.apk"
 }
