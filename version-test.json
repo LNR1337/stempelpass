@@ -1,6 +1,6 @@
 {
- "code": 240,
- "version": "1.97",
- "notes": "Navi: „Ende“ mit eigenem Fenster, beendet auch die Hintergrund-Navi · Knöpfe reagieren zuverlässig · eine Gehzeit-Rechnung überall · keine doppelten Ansagen im Sparmodus · unterwegs kein Wegwahl-Fenster mehr",
+ "code": 243,
+ "version": "2.00",
+ "notes": "Navi: eine Navi für alles (Stempel, Listen, Ausflug-Etappen, Abstecher) · „Ende“ fragt bei laufender Aufnahme · Stempel-Links öffnen die App · eigene Symbole für Aussicht, Parkplatz & Co. · Freunde: mehr Stempel sichtbar, Meilensteine nur einmal, Tagestouren aufklappbar",
  "apk": "Stempelpass-test.apk"
 }
