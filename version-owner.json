@@ -1,6 +1,6 @@
 {
- "code": 243,
- "version": "2.00",
- "notes": "Navi: eine Navi für alles (Stempel, Listen, Ausflug-Etappen, Abstecher) · „Ende“ fragt bei laufender Aufnahme · Stempel-Links öffnen die App · eigene Symbole für Aussicht, Parkplatz & Co. · Freunde: mehr Stempel sichtbar, Meilensteine nur einmal, Tagestouren aufklappbar",
+ "code": 244,
+ "version": "2.01",
+ "notes": "HWN 111: zweiter Stempelkasten an der Steinbergalm · gelbes „i“ an Stempeln mit amtlichem Hinweis · Versionsanzeige 2.00 statt 1.100",
  "apk": "Stempelpass-owner.apk"
 }
